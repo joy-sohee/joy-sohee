@@ -1,16 +1,21 @@
-## Hi there 👋
+### Hi, I'm Sohee Lee 👋
 
-<!--
-**joy-sohee/joy-sohee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Technical Consultant** specializing in **ServiceNow ITSM** & enterprise workflow delivery, with a backend software engineering background.
 
-Here are some ideas to get you started:
+- 💼 Currently at **IKC (Integrated Knowledge Consulting)** — Technical Lead, PM/EM, and ServiceNow implementation across telco, e-commerce, automotive, and banking enterprises.
+- 🔧 Core focus: **ITSM** (Incident, Problem, Change, Service Catalog), **Service Portal / Employee Center**, **Flow Designer**, **IntegrationHub**, and **CMDB / CSDM**.
+- 🛠️ Side projects: Building practical productivity & learning tools with JavaScript, PWA, and AI automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Certifications
+- ServiceNow Certified Implementation Specialist – Data Foundations (CMDB & CSDM)
+- ServiceNow Certified Implementation Specialist – IT Service Management (ITSM)
+- ServiceNow Certified Implementation Specialist – Discovery
+- ServiceNow Certified System Administrator (CSA)
+- Engineer Information Processing (정보처리기사)
+
+#### Tech Stack
+- **Platform:** ServiceNow (ITSM, CMDB, ITOM, Flow Designer, IntegrationHub, Service Portal)
+- **Languages & Backend:** JavaScript, Java, Spring Framework, SQL, Oracle Database, REST/SOAP API
+
+#### Connect
+- [LinkedIn](https://www.linkedin.com/in/sohee-lee-396154118/)
